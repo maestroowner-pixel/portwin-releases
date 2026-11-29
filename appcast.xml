@@ -4,17 +4,17 @@
     <title>PortWin</title>
     <link>https://portwin.kuka-lab.com</link>
     <item>
-      <title>PortWin 1.41</title>
-      <pubDate>Sat, 28 Nov 2026 16:44:37 +0000</pubDate>
-      <sparkle:version>42</sparkle:version>
-      <sparkle:shortVersionString>1.41</sparkle:shortVersionString>
+      <title>PortWin 1.42</title>
+      <pubDate>Sun, 29 Nov 2026 13:35:01 +0000</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>1.42</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Japanese and Korean games and programs without Unicode support now run with their own code page (932 or 949), even when your Mac uses another language: PortWin recognizes them by Japanese or Korean characters in their name and in the files next to them. Before, such games could quit silently.</li><li>After an update, PortWin shows what’s new; the full history is in Help → Change History.</li></ul>]]></description>
-      <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.41/PortWin.dmg" type="application/octet-stream" sparkle:edSignature="E5cd+pNhb36BOuTNvZ267vc2sVUf0N5CGEIbNd9XpXFHrxTdSX9ElwOw+nGv1XYFLS2Xx6yQ/HTqNqXKlY75BA==" length="387346659" />
+      <description><![CDATA[<ul><li>Buying PortWin now goes through Stripe: more ways to pay (Apple Pay, Google Pay, Klarna, local wallets and banks), with tax already included in the price. Your key appears right after payment and arrives by email. Keys bought earlier keep working — no need to enter them again.</li><li>Without a connection to the license server, a purchased PortWin keeps working for up to 90 days after the last key check (was 30).</li><li>“Contact the Developer…” opens a form on our website: you can write to us without opening your email app. Your PortWin and macOS versions are filled in automatically.</li></ul>]]></description>
+      <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.42/PortWin.dmg" type="application/octet-stream" sparkle:edSignature="gYrAsJKEabpZvQbygzdJ/mbqCyYHnJAiionHGUK8h/MvY6L3Kil1p5R8xcXttPJLETl8UrAtskMbhvxUW/lXDg==" length="387338347" />
       <sparkle:deltas>
-        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.41/PortWin-42-from-41.delta" sparkle:deltaFrom="41" type="application/octet-stream" sparkle:edSignature="LPMTvp9HXaxdH9Xr8rMOVqvOLDQfDCmys9JzImbRBV3nXeR4jDItNIGDFa/hUdvXucAHI52jrV5kVytg3Y5MDg==" length="819430" />
-        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.41/PortWin-42-from-40.delta" sparkle:deltaFrom="40" type="application/octet-stream" sparkle:edSignature="chgS0pfS+1nxMYBTe7YN0+t2OdQcevKZjTKCRGOBHBVry1y9+RNWl7FjenHH0LGiCHXvLsiZ/RnUijwSZELSBA==" length="834126" />
-        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.41/PortWin-42-from-39.delta" sparkle:deltaFrom="39" type="application/octet-stream" sparkle:edSignature="ARAsQUchHT3V0vPcuLUipVjtPaaFqPN8kLxdnz2ceQqRamnK3w6rdTbFDyA5sb0WCGf0ol/ZFmgsZ8R1U+mECQ==" length="1039066" />
+        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.42/PortWin-43-from-42.delta" sparkle:deltaFrom="42" type="application/octet-stream" sparkle:edSignature="fTJKaNUEzLZ9XnF9ROiCk3QNMgVINV5j3XiCb+l1IIeCRZfkuIMRT90nqez/iBCxTPY8QJtyKuOaAllzWAKIAQ==" length="628926" />
+        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.42/PortWin-43-from-41.delta" sparkle:deltaFrom="41" type="application/octet-stream" sparkle:edSignature="9IlIvYDgWhJHoSgsnpb+UedvELFjPC9G7ouVG7GEW+ehsyKpNktYPebXaL5rl6GgsvDl0MeXRy9aX/UQcLA7CQ==" length="825050" />
+        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.42/PortWin-43-from-40.delta" sparkle:deltaFrom="40" type="application/octet-stream" sparkle:edSignature="D4HJgkgPHD8vFmDjZqJfrob21fgC2FK/CVQbeSI7D8cZPbj0YKA0cV6AnlozoXexgEcxYcuIFa4QBK+8jCMnBQ==" length="843530" />
       </sparkle:deltas>
     </item>
   </channel>

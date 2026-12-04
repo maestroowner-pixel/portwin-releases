@@ -4,17 +4,17 @@
     <title>PortWin</title>
     <link>https://portwin.kuka-lab.com</link>
     <item>
-      <title>PortWin 1.43</title>
-      <pubDate>Sun, 29 Nov 2026 17:58:09 +0000</pubDate>
-      <sparkle:version>44</sparkle:version>
-      <sparkle:shortVersionString>1.43</sparkle:shortVersionString>
+      <title>PortWin 1.44</title>
+      <pubDate>Fri, 04 Dec 2026 23:16:35 +0000</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>1.44</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>DirectX 10–11 games (Skyrim and most games since 2010) show a black screen and close on the Wine 11 engine. PortWin no longer offers Wine 11 for them, explains this crash in Last Run and warns in Program Settings — including for mod loaders like SKSE.</li><li>In a bottle with Steam, PortWin warns when Wine 11 is selected: Steam’s windows are black on it. The Choose DXMT button brings back the built-in engine.</li><li>When a game is started by a loader (such as SKSE), Last Run no longer says “closed normally” if the game itself crashed a few seconds later.</li><li>System Check now also tests DirectX 11 output to a window — you can see which engine won’t show DirectX 10–11 games.</li><li>A new launch screen with the animated PortWin logo.</li></ul>]]></description>
-      <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.43/PortWin.dmg" type="application/octet-stream" sparkle:edSignature="pocqrVimBJ/oJqg0nIPHc7g2oa1eNC3qNLvQtfyoMpcdBzs7pX8gZS4+cLyDkRR/f1U5d+9ximQDfHn76xEQDQ==" length="387850221" />
+      <description><![CDATA[<ul><li>A new program setting, “Without DXMT”, runs DirectX through OpenGL. It’s for launchers and apps (for example, ones built with Flutter) that close on the built-in engine as soon as their window opens, with “Failed to create metal view”. “Fix Automatically” turns it on for you.</li><li>D3DMetal can be added from the Game Porting Toolkit 4 image: PortWin finds it inside the nested “Evaluation environment” image.</li><li>What’s New and the tour now open after the launch screen, on top of the main window, instead of underneath it.</li></ul>]]></description>
+      <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.44/PortWin.dmg" type="application/octet-stream" sparkle:edSignature="eFsu412kd/rnLG18kXU/U+AVME5FMVaoOlfv0TKMGC3+HXUAhdEvokPoAeZge6tTsDn8Bidy4kxzaJ0D2jEzAw==" length="388549629" />
       <sparkle:deltas>
-        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.43/PortWin-44-from-43.delta" sparkle:deltaFrom="43" type="application/octet-stream" sparkle:edSignature="jGLjz4zf52738LvcYLB547ghUjbGW24va2odfumEAHGEd+cnDR0YAGkeKM+VmsHInISOG/K5zTwYm73QzcjfAQ==" length="1556990" />
-        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.43/PortWin-44-from-42.delta" sparkle:deltaFrom="42" type="application/octet-stream" sparkle:edSignature="TKbC6dG+cd3JkvtQnWantye6xpkk/jSCfSpOwaK6axCGu9jX9CzM9allgKhCsMroO3+ynCdhfW96mufPr5yZDQ==" length="1559478" />
-        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.43/PortWin-44-from-41.delta" sparkle:deltaFrom="41" type="application/octet-stream" sparkle:edSignature="DGahnW2Dq10+rjkB1NYmTdVIEqh50PfPvrxJwPvkBKRnsIIRth+ZVr5qR98M1Ors5G1XHMCkZLKTcKfk6y0xAw==" length="1643550" />
+        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.44/PortWin-45-from-44.delta" sparkle:deltaFrom="44" type="application/octet-stream" sparkle:edSignature="PZF5bvcg9BARnpGC9SI0DNiX3WFkx8zU0Zi4OubgEWu750bx2ooRAax1cUQYhcZvfZnVqSZl+TCMN0Hn1weqCA==" length="1092730" />
+        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.44/PortWin-45-from-43.delta" sparkle:deltaFrom="43" type="application/octet-stream" sparkle:edSignature="4KdDcUGVWFHP8qZP8UwxUnccH4NyiECNJN1TPKuz8XReXOdem9+oOOjyxPOWJ+D6FU7ollp5ODughzHQUiN8Dw==" length="1862314" />
+        <enclosure url="https://github.com/maestroowner-pixel/portwin-releases/releases/download/v1.44/PortWin-45-from-42.delta" sparkle:deltaFrom="42" type="application/octet-stream" sparkle:edSignature="RJQmTo7WrEM6C1ikgiMMB6ejumCQyZ+tzIHCkv/DSzlI9olRtOPcgS/pmbRrh+1oZwKMBNtCwB8hT6wkoOQrBw==" length="1866542" />
       </sparkle:deltas>
     </item>
   </channel>
